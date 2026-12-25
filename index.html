@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>羊毛情报局 · 免费福利情报</title>
+<meta name="description" content="AI会员、免费API、Token、服务器、域名、正版软件、游戏与会员福利，每日三次核实更新。">
+<style>
+:root{--bg:#0f1115;--card:#1a1e27;--card2:#222836;--text:#f2f4f8;--muted:#9aa4b5;--line:#2b3245;--gold:#f5c451;--red:#ff5a5a;--orange:#ff9f43;--green:#2ed573;--gray:#a4b0be;--accent:#ffd32a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header{padding:22px 16px 10px;max-width:1080px;margin:auto}
+h1{margin:0;font-size:30px;letter-spacing:1px}h1 .dot{color:var(--accent)}
+.sub{color:var(--muted);margin-top:6px;font-size:13px;line-height:1.6}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px}
+.stat b{color:var(--accent);font-size:16px}
+main{max-width:1080px;margin:auto;padding:6px 16px 40px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.tab.on{background:var(--accent);color:#111;border-color:var(--accent);font-weight:700}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px}
+input[type=search]{flex:1 1 200px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:11px 14px;font-size:15px}
+select{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:11px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:9px}
+.card.urgent{border-color:var(--red);box-shadow:0 0 0 1px var(--red) inset}
+.top{display:flex;align-items:center;gap:11px}
+.logo{width:44px;height:44px;border-radius:12px;background:#fff;object-fit:contain;padding:5px;flex:0 0 auto}
+.logo-fallback{width:44px;height:44px;border-radius:12px;background:var(--accent);color:#111;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:19px;flex:0 0 auto}
+.name{font-weight:700;font-size:16px;line-height:1.35;flex:1}
+.grade{flex:0 0 auto;font-weight:800;border-radius:9px;padding:4px 9px;font-size:13px;color:#111}
+.gS{background:var(--red);color:#fff}.gA{background:var(--orange)}.gB{background:var(--green)}.gC{background:var(--gray)}
+.benefit{font-size:14px;line-height:1.65}
+.meta{font-size:12.5px;color:var(--muted);line-height:1.7}
+.meta b{color:var(--text);font-weight:600}
+.price{color:var(--gold);font-weight:700}
+.count{font-size:13px;font-weight:700;color:var(--accent)}
+.count.hot{color:var(--red)}
+.flags{display:flex;gap:6px;flex-wrap:wrap}
+.flag{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:3px 8px;color:var(--muted)}
+.flag.warn{color:#ffb3b3;border-color:#6e2b2b}
+.flag.good{color:#a7f3c5;border-color:#235c38}
+.actions{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.claim{flex:1;text-align:center;background:var(--accent);color:#111;font-weight:800;text-decoration:none;border-radius:12px;padding:12px;font-size:15px}
+.mini{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:12px;padding:0 13px;font-size:14px;cursor:pointer}
+.mini.on{background:#2f3a52;border-color:var(--accent);color:var(--accent)}
+.empty{color:var(--muted);text-align:center;padding:48px 0;font-size:15px}
+footer{max-width:1080px;margin:auto;padding:0 16px 34px;color:var(--muted);font-size:12.5px;line-height:1.8}
+@media(max-width:480px){h1{font-size:26px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>羊毛情报局<span class="dot">.</span></h1>
+<div class="sub">AI 会员 · 免费 API / Token · 服务器域名 · 正版软件 · 游戏 · 会员福利<br>每天北京时间 08:00 / 12:00 / 20:00 搜索核实更新，优先官方活动页，过滤钓鱼与不明兑换码。</div>
+<div class="stats" id="stats"></div>
+</header>
+<main>
+<nav class="tabs" id="tabs"></nav>
+<div class="tools">
+<input type="search" id="q" placeholder="搜索产品、福利、分类…">
+<select id="cat"><option value="">全部分类</option></select>
+<select id="grade"><option value="">全部等级</option><option>S</option><option>A</option><option>B</option><option>C</option></select>
+</div>
+<section class="grid" id="grid"></section>
+<div class="empty" id="empty" hidden>这个专区暂时没有符合条件的福利。</div>
+</main>
+<footer>
+更新时间：<span id="gen"></span>（北京时间）· 等级：🔴S 高价值会员/永久授权/大额算力/免费服务器 🟠A 高价值限免/付费软件/长期免费 🟢B 普通试用/小额积分/游戏礼包 ⚪C 价值较低或门槛较高<br>
+领取前请再核对官方页面条款；标注绑卡、实名、自动续费、地区与新用户资格。已领取/收藏只保存在你自己的浏览器里。
+</footer>
+<script>
+const DATA = {"generatedAt": "2026-12-25 10:19", "items": [{"autoRenew": false, "benefit": "$500 文档提取 API 免费额度，领取后 3 个月内有效，另有免费档每月 $5", "category": "API与Token", "claimUrl": "https://www.nutrient.io/api/data-extraction-api/credits-promo/", "condition": "注册并验证邮箱后在官方页点 Claim；每组织限领 1 次；仅云端 API，不含自托管 SDK", "deadline": null, "deadlineNote": "官方未公布领取截止日", "discoveredAt": "2026-12-25", "grade": "S", "id": "nutrient-500", "logoDomain": "nutrient.io", "name": "Nutrient Data Extraction API", "needCard": false, "newUserOnly": false, "notes": "免绑卡，领取不会开通付费；额度用完请求自动停止。", "originalPrice": "$500", "permanent": false, "realName": false, "region": "未注明地区限制", "source": "官方活动页"}, {"autoRenew": false, "benefit": "连接付费 ChatGPT 免费使用 Devin 30 天，含 $200 Cloud 额度与 Bots，约等于 Max 月费价值", "category": "AI会员", "claimUrl": "https://app.devin.ai/chatgpt", "condition": "需 ChatGPT Go/Plus/Pro/Business 付费计划 + 连接 GitHub；限 Devin 免费版或新用户；模型消耗自己的 ChatGPT 额度", "deadline": "2027-01-03T23:59:00+08:00", "deadlineNote": "2027-01-03 前兑换，官方未公布截止时区；30 天从兑换日起算", "discoveredAt": "2026-12-25", "grade": "S", "id": "devin-chatgpt-200", "logoDomain": "devin.ai", "name": "Devin（Cognition）", "needCard": false, "newUserOnly": true, "notes": "免绑卡。建议挑一个能集中用的月份再兑换，别浪费 30 天窗口。", "originalPrice": "$200/月（Max）", "permanent": false, "realName": false, "region": "未公布国家名单", "source": "Cognition 官方公告（X）"}, {"autoRenew": false, "benefit": "Replit Pro 免费 2 个月（最多 15 名协作者、10 个并行 Agent 任务）", "category": "AI会员", "claimUrl": "https://replit.com/holiday-promo-2026", "condition": "仅限活动期内用符合资格的公司域名工作邮箱新注册并验证；个人邮箱、已有订阅邮箱不符合", "deadline": "2027-01-01T15:59:00+08:00", "deadlineNote": "2026-12-31 23:59 PST 截止注册", "discoveredAt": "2026-12-25", "grade": "S", "id": "replit-pro-2mo", "logoDomain": "replit.com", "name": "Replit Pro", "needCard": false, "newUserOnly": true, "notes": "免绑卡；用工作邮箱前先确认公司政策。2 个月从验证邮箱起算。", "originalPrice": "$100/月", "permanent": false, "realName": false, "region": "未注明，违规地区无效", "source": "Replit 官方活动页"}, {"autoRenew": false, "benefit": "实名后每日免费 1 亿 Token（qiniu/conatus-free，1M 上下文/128K 输出），每日重置不结转", "category": "API与Token", "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026", "condition": "七牛云账号实名认证后开通；单笔充值>100 元升至每日 10 亿（不建议为额度充值）", "deadline": "2026-12-31T23:59:00+08:00", "deadlineNote": "到期停调，剩余额度不折算", "discoveredAt": "2026-12-25", "grade": "S", "id": "qiniu-conatus", "logoDomain": "qiniu.com", "name": "七牛云 Conatus", "needCard": false, "newUserOnly": false, "notes": "需实名；用尽直接报错、不自动扣费。把批处理大任务排进窗口，结果落袋。", "originalPrice": "大额算力（活动专用模型）", "permanent": false, "realName": true, "region": "中国大陆实名", "source": "七牛云官方活动页"}, {"autoRenew": false, "benefit": "假日神秘游戏免费领取，领取后永久入库", "category": "游戏", "claimUrl": "https://store.epicgames.com/free-games", "condition": "免费 Epic 账号，在商店页点 Get 并以 $0 下单", "deadline": "2026-12-26T00:00:00+08:00", "deadlineNote": "2026-12-25 16:00 UTC 截止，随后换下一款神秘游戏", "discoveredAt": "2026-12-25", "grade": "A", "id": "epic-sea-of-stars", "logoDomain": "epicgames.com", "name": "Epic Games《Sea of Stars: Sunset Edition》", "needCard": false, "newUserOnly": false, "notes": "今晚 0 点截止，先领了再说。", "originalPrice": "$34.99", "permanent": false, "realName": false, "region": "以商店页显示为准", "source": "Epic 官方商店/官方 X"}, {"autoRenew": false, "benefit": "40+ 开源模型（DeepSeek/GLM/MiniMax 等）一个 OpenAI 兼容 Key 免费调用", "category": "API与Token", "claimUrl": "https://sybil.com/", "condition": "注册创建 API Key 即可；免费账号有速率与并发限制", "deadline": "2027-01-02T01:00:00+08:00", "deadlineNote": "2027-01-01 09:00 PT 结束免费，之后转付费", "discoveredAt": "2026-12-25", "grade": "A", "id": "sybil-free-api", "logoDomain": "sybil.com", "name": "Sybil 开源模型 API", "needCard": false, "newUserOnly": false, "notes": "官方文档写明免费期内不扣额度；冷门模型首次唤醒可能等几分钟。", "originalPrice": "Starter $60/月用量起", "permanent": false, "realName": false, "region": "未注明地区限制", "source": "Sybil 官方文档"}, {"autoRenew": false, "benefit": "WorkBuddy 客户端内限时免费使用 Hy4.1 flash（1M 上下文，电脑操作能力）", "category": "AI会员", "claimUrl": "https://www.workbuddy.cn/", "condition": "安装 WorkBuddy（国内版/国际版均可），模型列表切换 Hy4.1 flash；每日额度细则以客户端为准", "deadline": "2027-01-31T23:59:00+08:00", "deadlineNote": "限免至 2027-01-31", "discoveredAt": "2026-12-25", "grade": "A", "id": "workbuddy-hy41", "logoDomain": "workbuddy.cn", "name": "腾讯 WorkBuddy · 混元 Hy4.1 flash", "needCard": false, "newUserOnly": false, "notes": "仅客户端内免费，API 侧收费。", "originalPrice": "API 输入 ¥0.5/百万 Token 起", "permanent": false, "realName": false, "region": "国内版/国际版账号独立", "source": "腾讯 WorkBuddy 官方公众号/官方 X"}, {"autoRenew": false, "benefit": "新注册用户客户端内限时免费体验 Kimi-K3.2-Flash（1M 上下文，图片/视频输入）", "category": "AI会员", "claimUrl": "https://forum.trae.cn/t/topic/616490", "condition": "2026-12-26 00:00 前完成 TRAE 中国版新账号注册并登录，升级最新版后选模型", "deadline": "2026-12-26T00:00:00+08:00", "deadlineNote": "今晚 0 点截止", "discoveredAt": "2026-12-25", "grade": "B", "id": "trae-kimi-flash", "logoDomain": "trae.cn", "name": "TRAE 中国版 · Kimi-K3.2-Flash", "needCard": false, "newUserOnly": true, "notes": "仅客户端内体验，不是独立 API 额度；老用户是否免费官方未明说。", "originalPrice": "客户端积分计费", "permanent": false, "realName": false, "region": "仅 TRAE 中国版", "source": "TRAE 官方中文社区"}, {"autoRenew": false, "benefit": "国际版零积分限免 Kimi K3.2 Flash 三天", "category": "AI会员", "claimUrl": "https://workbuddy.ai/", "condition": "仅 workbuddy.ai 国际版账号/客户端；国内版不参加", "deadline": "2026-12-27T00:00:00+08:00", "deadlineNote": "免费至 12-26，具体时刻官方未公布", "discoveredAt": "2026-12-25", "grade": "B", "id": "workbuddy-intl-kimi", "logoDomain": "workbuddy.ai", "name": "WorkBuddy 国际版 · Kimi K3.2 Flash", "needCard": false, "newUserOnly": false, "notes": "与 TRAE 那条二选一先用即可。", "originalPrice": "客户端积分计费", "permanent": false, "realName": false, "region": "仅国际版", "source": "WorkBuddy 国际版官方 X"}, {"autoRenew": true, "benefit": "付费计划用量按一半计（等效翻倍，含 Claude Code）；另有一次限额重置", "category": "AI会员", "claimUrl": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion", "condition": "仅 Pro/Max/Ultra/Team 等付费计划且账号在活动前已创建；重置在 Settings > Usage 手动点", "deadline": "2026-12-25T15:59:00+08:00", "deadlineNote": "重置今天 15:59 前不用作废；翻倍至 2027-01-04 上午", "discoveredAt": "2026-12-25", "grade": "B", "id": "claude-holiday", "logoDomain": "claude.com", "name": "Claude 节日用量翻倍 + 免费重置", "needCard": true, "newUserOnly": false, "notes": "只有已经付费的人能用；没订阅不要为这个新开。重置等额度快用完再点。", "originalPrice": "Pro $20/月起", "permanent": false, "realName": false, "region": "以官方页为准", "source": "Anthropic 官方帮助中心"}, {"autoRenew": false, "benefit": "免费一年 Gear Pro（开发者工具、智能翻译等高级功能），V2EX 独家 1,000 枚兑换码先到先得", "category": "正版软件", "claimUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=1458962238&code=V2EX26", "condition": "iOS 下载 Gear 后用官方兑换链接兑换；新老用户均可", "deadline": "2027-01-01T23:59:00+08:00", "deadlineNote": "截止 2027-01-01，码领完即止", "discoveredAt": "2026-12-25", "grade": "B", "id": "gear-pro-1yr", "logoDomain": "gear4.app", "name": "Gear 浏览器 Pro 高级版", "needCard": false, "newUserOnly": false, "notes": "开发者明示到期不自动续期。", "originalPrice": "Pro 年费", "permanent": false, "realName": false, "region": "App Store 账号地区以兑换页为准", "source": "V2EX 开发者官方帖"}, {"autoRenew": false, "benefit": "5 款 Windows 付费软件各送 1 年授权（含免费更新），总价值 $200+；第一轮 3 款至 12-27，第二轮 12-28 至 01-04", "category": "正版软件", "claimUrl": "https://www.videoconverterfactory.com/christmas/", "condition": "官网活动页填邮箱领授权码，无需社交分享；须在 2027-01-04 前激活", "deadline": "2026-12-27T23:59:00+08:00", "deadlineNote": "第一轮截止 12-27；全部授权 2027-01-04 前激活", "discoveredAt": "2026-12-25", "grade": "B", "id": "wonderfox-christmas", "logoDomain": "videoconverterfactory.com", "name": "WonderFox 圣诞软件礼包", "needCard": false, "newUserOnly": false, "notes": "只从官网下载，防假下载页捆绑软件；赠送授权无技术支持。", "originalPrice": "$200+（5 款合计）", "permanent": false, "realName": false, "region": "Windows 版", "source": "WonderFox 官方活动页"}, {"autoRenew": false, "benefit": "18 枚 Mac/iOS 正版软件兑换码抽签，总价值 ¥5,000+，另有压轴软件", "category": "正版软件", "claimUrl": "https://waerfa.com/box", "condition": "站内信验证、写短评、转发评论等任务攒券（每人封顶 3 张），按券加权抽签", "deadline": "2026-12-25T21:00:00+08:00", "deadlineNote": "今晚 21:00 开奖", "discoveredAt": "2026-12-25", "grade": "B", "id": "mac-waerfa-pool", "logoDomain": "waerfa.com", "name": "Mac 玩儿法圣诞正版软件福利池", "needCard": false, "newUserOnly": false, "notes": "抽奖性质，不是人人有份；任务成本自己掂量。", "originalPrice": "¥5,000+（奖池）", "permanent": false, "realName": false, "region": "Mac/iOS", "source": "V2EX 官方活动帖"}, {"autoRenew": false, "benefit": "物品管理 App 永久会员内购限免（美区 App Store 显示 $0.00）", "category": "正版软件", "claimUrl": "https://apps.apple.com/us/app/cubebox-home-inventory-cost/id6741532253", "condition": "iOS 17+ 下载后在应用内升级永久会员，确认弹窗价格为 $0 再确认", "deadline": null, "deadlineNote": "限免随时结束，官方未公布截止", "discoveredAt": "2026-12-25", "grade": "B", "id": "cubebox-lifetime", "logoDomain": "apps.apple.com", "name": "CubeBox 理物 · 永久会员限免", "needCard": false, "newUserOnly": false, "notes": "如果显示收费说明限免已结束，不要点试用/订阅。", "originalPrice": "$12.99", "permanent": false, "realName": false, "region": "各区价格不同，务必核对 $0", "source": "App Store 官方页"}, {"autoRenew": false, "benefit": "给项目添加移动 App 的消息最高免 20 credits，自动抵扣", "category": "AI会员", "claimUrl": "https://lovable.dev/", "condition": "2026-12-17 至 12-31 期间在 Lovable 项目中添加移动 App", "deadline": "2026-12-31T23:59:00+08:00", "deadlineNote": "至 2026-12-31", "discoveredAt": "2026-12-25", "grade": "B", "id": "lovable-20-credits", "logoDomain": "lovable.dev", "name": "Lovable 移动 App 免费额度", "needCard": false, "newUserOnly": false, "notes": "小额积分，有现成项目再用。", "originalPrice": "按 credits 计费", "permanent": false, "realName": false, "region": "未注明", "source": "Lovable 官方活动"}, {"autoRenew": false, "benefit": "每月 100,000 次免费搜索/抓取请求，每月自动重置", "category": "API与Token", "claimUrl": "https://keenable.ai/", "condition": "Google 账号注册后在控制台建 API Key；临时邮箱可能只有 1,000 次/月", "deadline": null, "deadlineNote": "长期免费档", "discoveredAt": "2026-12-23", "grade": "A", "id": "keenable-100k", "logoDomain": "keenable.ai", "name": "Keenable 搜索 API", "needCard": false, "newUserOnly": false, "notes": "你已接入 Muse 并在用；有用户反馈控制台可能提示绑卡才给满额，用完返回 402 不自动扣费（勿开自动充值）。", "originalPrice": "约 $400/月（按 $4/千次折算）", "permanent": true, "realName": false, "region": "未注明", "source": "Keenable 官网/LINUX DO 实测"}, {"autoRenew": false, "benefit": "永久免费 Arm 服务器 2 OCPU/12GB + 200GB 存储 + 10TB 流量，另有 $300/30 天试用额度", "category": "服务器域名", "claimUrl": "https://www.oracle.com/cloud/free/", "condition": "注册需信用卡/借记卡做身份验证（临时授权冻结 3-5 天释放）；免费资源只能建在注册时选的主区域", "deadline": null, "deadlineNote": "长期免费档", "discoveredAt": "2026-12-25", "grade": "S", "id": "oracle-always-free", "logoDomain": "oracle.com", "name": "Oracle Cloud Always Free", "needCard": true, "newUserOnly": true, "notes": "需绑卡验证，未经你确认我不会代注册。闲置机器可能被回收。", "originalPrice": "同规格 VPS 约 $20+/月", "permanent": true, "realName": false, "region": "主区域注册后不可改；热门区常无容量", "source": "Oracle 官方文档"}, {"autoRenew": false, "benefit": "每天 10,000 Neurons 免费推理额度，OpenAI 兼容 API", "category": "API与Token", "claimUrl": "https://developers.cloudflare.com/workers-ai/", "condition": "Cloudflare 免费账号开通 Workers AI", "deadline": null, "deadlineNote": "长期免费档", "discoveredAt": "2026-12-25", "grade": "A", "id": "cloudflare-workers-ai", "logoDomain": "cloudflare.com", "name": "Cloudflare Workers AI", "needCard": false, "newUserOnly": false, "notes": "适合轻量常驻调用。", "originalPrice": "按 Neurons 计费", "permanent": true, "realName": false, "region": "未注明", "source": "Cloudflare 官方文档"}, {"autoRenew": false, "benefit": "AI Studio 项目免费使用部分 Gemini 模型，每日重置限额", "category": "API与Token", "claimUrl": "https://aistudio.google.com/", "condition": "Google AI Studio 创建项目并取 Key；部分项目需额外验证", "deadline": null, "deadlineNote": "长期免费档", "discoveredAt": "2026-12-25", "grade": "A", "id": "gemini-api-free", "logoDomain": "google.com", "name": "Google Gemini API 免费层", "needCard": false, "newUserOnly": false, "notes": "免费层数据可能用于改进产品，敏感内容别喂。", "originalPrice": "按 Token 计费", "permanent": true, "realName": false, "region": "部分地区不可用", "source": "Google 官方文档"}, {"autoRenew": false, "benefit": "学生免费：GitHub Pro、Copilot Student、JetBrains、Azure $100、免费域名等 80+ 权益", "category": "服务器域名", "claimUrl": "https://education.github.com/pack", "condition": "需在读学生身份验证（学校邮箱或在读证明），13 岁以上", "deadline": null, "deadlineNote": "长期项目，验证有效期 2 年", "discoveredAt": "2026-12-25", "grade": "C", "id": "github-student-pack", "logoDomain": "github.com", "name": "GitHub Student Developer Pack", "needCard": false, "newUserOnly": false, "notes": "价值高但门槛高：非在读学生领不了，故评 C 级留档。", "originalPrice": "首年价值 $700+（估算）", "permanent": true, "realName": true, "region": "未注明国家限制", "source": "GitHub Education 官方页"}]};
+const items = DATA.items || [];
+document.getElementById('gen').textContent = DATA.generatedAt || '';
+const LS_C='ym_claimed', LS_F='ym_fav';
+const claimed=new Set(JSON.parse(localStorage.getItem(LS_C)||'[]'));
+const fav=new Set(JSON.parse(localStorage.getItem(LS_F)||'[]'));
+const save=()=>{localStorage.setItem(LS_C,JSON.stringify([...claimed]));localStorage.setItem(LS_F,JSON.stringify([...fav]))};
+const now=()=>Date.now();
+const deadline=it=>it.deadline?new Date(it.deadline).getTime():null;
+const expired=it=>{const d=deadline(it);return d&&d<now()};
+const todayBJ=()=>new Date(now()+8*3600e3).toISOString().slice(0,10);
+const SECTIONS=[
+ ['today','今日新增',it=>(it.discoveredAt||'').slice(0,10)===todayBJ()&&!expired(it)],
+ ['hot','重磅福利',it=>['S','A'].includes(it.grade)&&!expired(it)],
+ ['soon','即将过期',it=>{const d=deadline(it);return d&&d>now()&&d-now()<72*3600e3}],
+ ['perm','永久免费',it=>it.permanent&&!expired(it)],
+ ['claimed','已领取',it=>claimed.has(it.id)],
+ ['fav','我的收藏',it=>fav.has(it.id)],
+ ['all','全部',it=>!expired(it)],
+];
+let cur='today';
+const tabs=document.getElementById('tabs');
+function renderTabs(){tabs.innerHTML=SECTIONS.map(([k,label,fn])=>`<button class="tab ${k===cur?'on':''}" data-k="${k}">${label} ${items.filter(fn).length}</button>`).join('');
+tabs.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{cur=b.dataset.k;render()});}
+const cats=[...new Set(items.map(i=>i.category).filter(Boolean))];
+const catSel=document.getElementById('cat');
+cats.forEach(c=>{const o=document.createElement('option');o.textContent=c;o.value=c;catSel.appendChild(o)});
+function stats(){const s=items.filter(i=>i.grade==='S'&&!expired(i)).length;
+const soon=items.filter(i=>{const d=deadline(i);return d&&d>now()&&d-now()<24*3600e3}).length;
+document.getElementById('stats').innerHTML=`<span class="stat">在库 <b>${items.filter(i=>!expired(i)).length}</b></span><span class="stat">🔴 S级 <b>${s}</b></span><span class="stat">24小时内截止 <b>${soon}</b></span><span class="stat">永久免费 <b>${items.filter(i=>i.permanent).length}</b></span>`}
+function countdown(it){const d=deadline(it);if(!d)return it.permanent?'长期免费':'截止时间未公布';
+let ms=d-now();if(ms<=0)return '已截止';
+const days=Math.floor(ms/86400e3),h=Math.floor(ms%86400e3/3600e3),m=Math.floor(ms%3600e3/60e3),s=Math.floor(ms%60e3/1e3);
+return '剩余 '+(days?days+'天 ':'')+String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function fmtDeadline(it){if(!it.deadline)return it.deadlineNote||'未公布';
+const d=new Date(it.deadline);const bj=new Date(d.getTime()+8*3600e3);
+const str=bj.toISOString().slice(0,16).replace('T',' ');
+return str+'（北京时间）'+(it.deadlineNote?' · '+it.deadlineNote:'')}
+function flags(it){const f=[];
+f.push(it.needCard?['⚠️ 需绑卡','warn']:['免绑卡','good']);
+if(it.realName)f.push(['需实名认证','warn']);
+f.push(it.autoRenew?['⚠️ 自动续费','warn']:['不自动续费','good']);
+if(it.newUserOnly)f.push(['仅新用户','warn']);
+if(it.region)f.push([it.region,'']);
+return f.map(([t,c])=>`<span class="flag ${c}">${t}</span>`).join('')}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function card(it){const d=deadline(it);const urgent=d&&d>now()&&d-now()<24*3600e3;
+const logo=it.logoDomain?`<img class="logo" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(it.logoDomain)}&sz=128" alt="" onerror="this.outerHTML='<div class=logo-fallback>${esc((it.name||'?').trim()[0])}</div>'">`:`<div class="logo-fallback">${esc((it.name||'?').trim()[0])}</div>`;
+return `<article class="card ${urgent?'urgent':''}">
+<div class="top">${logo}<div class="name">${esc(it.name)}</div><span class="grade g${esc(it.grade)}">${esc(it.grade)}级</span></div>
+<div class="benefit">${esc(it.benefit)}</div>
+<div class="meta">原价：<span class="price">${esc(it.originalPrice||'—')}</span> · ${esc(it.category||'')}<br>
+领取条件：<b>${esc(it.condition||'')}</b><br>
+截止：<b>${esc(fmtDeadline(it))}</b>${it.source?' · 来源：'+esc(it.source):''}
+${it.notes?'<br>'+esc(it.notes):''}</div>
+<div class="count ${urgent?'hot':''}" data-count="${esc(it.id)}">${countdown(it)}</div>
+<div class="flags">${flags(it)}</div>
+<div class="actions">
+<a class="claim" href="${esc(it.claimUrl)}" target="_blank" rel="noopener noreferrer">官方领取</a>
+<button class="mini ${claimed.has(it.id)?'on':''}" data-claim="${esc(it.id)}">${claimed.has(it.id)?'已领取 ✓':'标记已领取'}</button>
+<button class="mini ${fav.has(it.id)?'on':''}" data-fav="${esc(it.id)}">${fav.has(it.id)?'★':'☆'}</button>
+</div></article>`}
+function render(){renderTabs();stats();
+const q=document.getElementById('q').value.trim().toLowerCase();
+const cat=catSel.value,gr=document.getElementById('grade').value;
+const fn=SECTIONS.find(s=>s[0]===cur)[2];
+let list=items.filter(fn).filter(it=>(!cat||it.category===cat)&&(!gr||it.grade===gr)&&(!q||JSON.stringify(it).toLowerCase().includes(q)));
+const order={S:0,A:1,B:2,C:3};
+list.sort((a,b)=>{const da=deadline(a)??Infinity,db=deadline(b)??Infinity;
+if(cur==='soon')return da-db;return (order[a.grade]-order[b.grade])||(da-db)});
+document.getElementById('grid').innerHTML=list.map(card).join('');
+document.getElementById('empty').hidden=list.length>0;
+document.querySelectorAll('[data-claim]').forEach(b=>b.onclick=()=>{claimed.has(b.dataset.claim)?claimed.delete(b.dataset.claim):claimed.add(b.dataset.claim);save();render()});
+document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{fav.has(b.dataset.fav)?fav.delete(b.dataset.fav):fav.add(b.dataset.fav);save();render()});}
+document.getElementById('q').oninput=render;catSel.onchange=render;document.getElementById('grade').onchange=render;
+render();
+setInterval(()=>{document.querySelectorAll('[data-count]').forEach(el=>{const it=items.find(i=>i.id===el.dataset.count);if(it)el.textContent=countdown(it)})},1000);
+</script>
+</body>
+</html>
