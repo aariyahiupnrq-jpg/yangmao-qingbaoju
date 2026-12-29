@@ -1,8 +1,118 @@
 {
-  "generatedAt": "2026-12-29T12:00:00+08:00",
+  "generatedAt": "2026-12-29T20:01:57.717392+08:00",
   "items": [
     {
-      "id": "amd-token-factory",
+      "id": "84",
+      "name": "You.com Startup Grant 初创额度",
+      "category": "API与Token",
+      "grade": "A",
+      "benefit": "审核通过最高$1,000 API额度（Web Search/Contents/Research至Deep档），6个月有效；与新账号$100注册额度是两笔",
+      "originalPrice": "最高$1,000",
+      "condition": "25人以下、Pre-seed至Series A、做AI原生/LLM Agent产品，需公司邮箱填表申请，滚动审核多在48小时内出结果",
+      "deadline": null,
+      "deadlineNote": "官方未公布申请截止日；额度发放后6个月过期",
+      "claimUrl": "https://you.com/startup-grant",
+      "source": "You.com官方Startup Grant页（2026-12-29核实）",
+      "logoDomain": "you.com",
+      "discoveredAt": "2026-12-29",
+      "permanent": false,
+      "needCard": false,
+      "realName": false,
+      "autoRenew": false,
+      "region": "未注明地区限制（资格以审核为准）",
+      "newUserOnly": false,
+      "notes": "个人邮箱不符合；额度用完转按量付费，官方称不自动惊喜扣费。未经你确认我不会代申请/提交信息。"
+    },
+    {
+      "id": "85",
+      "name": "Corti for Startups 额度",
+      "category": "API与Token",
+      "grade": "A",
+      "benefit": "审核通过最高$5,000额度，Corti模型+语音/医疗编码/Agent API通用，12个月有效，可用于生产，无股权要求",
+      "originalPrice": "最高$5,000",
+      "condition": "Pre-seed至Series B、做关键行业（以医疗为主）AI，需清晰产品命题+可运行原型/MVP+商业化路径，填表申请",
+      "deadline": null,
+      "deadlineNote": "官方未公布申请截止日；滚动审核，官方称两周内回复，额度12个月有效",
+      "claimUrl": "https://corti.ai/startups",
+      "source": "Corti官方Startups页（2026-12-29核实）",
+      "logoDomain": "corti.ai",
+      "discoveredAt": "2026-12-29",
+      "permanent": false,
+      "needCard": false,
+      "realName": false,
+      "autoRenew": false,
+      "region": "全球（官方博客称全球开放）",
+      "newUserOnly": false,
+      "notes": "金额大但行业与原型门槛高，个人普通项目大概率不批，故未列S级。未经你确认我不会代申请/提交信息。"
+    },
+    {
+      "id": "86",
+      "name": "OpenHands × micro1 免费额度",
+      "category": "AI会员",
+      "grade": "A",
+      "benefit": "申请审核通过得$100 OpenHands额度跑AI编程Agent",
+      "originalPrice": "$100",
+      "condition": "在官方页填申请说明自己与使用计划，审核通过后到账；官方未公布截止日/额度有效期/地区名单",
+      "deadline": null,
+      "deadlineNote": "官方未公布申请截止日与额度过期时间，以账号内条款为准",
+      "claimUrl": "https://www.openhands.dev/freetokens",
+      "source": "OpenHands官方免费额度页（2026-12-29核实）",
+      "logoDomain": "openhands.dev",
+      "discoveredAt": "2026-12-29",
+      "permanent": false,
+      "needCard": false,
+      "realName": false,
+      "autoRenew": false,
+      "region": "未注明地区限制",
+      "newUserOnly": false,
+      "notes": "代价写在官方页：使用期间Agent交互数据共享给micro1做模型训练，只适合公开/非敏感仓库，勿跑公司或客户代码。未经你确认我不会代申请。"
+    },
+    {
+      "id": "87",
+      "name": "Diffbot API 免费档",
+      "category": "API与Token",
+      "grade": "B",
+      "benefit": "每月10,000 credits（Extract/NLP/Web Search各1 credit、知识图谱实体25 credits起），四款API全含，1并发",
+      "originalPrice": "Startup档$299/月起",
+      "condition": "注册免费账号取Token，免绑卡；超额返回429不扣费，额度每账期重置",
+      "deadline": null,
+      "deadlineNote": "长期免费档，官方未公布结束日",
+      "claimUrl": "https://www.diffbot.com/pricing",
+      "source": "Diffbot官方定价页（2026-12-29核实）",
+      "logoDomain": "diffbot.com",
+      "discoveredAt": "2026-12-29",
+      "permanent": true,
+      "needCard": false,
+      "realName": false,
+      "autoRenew": false,
+      "region": "未注明地区限制",
+      "newUserOnly": false,
+      "notes": "免费档不含Crawl批量抓取；升级才需绑支付方式。未经你确认我不会代注册。"
+    },
+    {
+      "id": "88",
+      "name": "Arka API 新账号免费Token",
+      "category": "API与Token",
+      "grade": "C",
+      "benefit": "每账号一次性100万Token（输入+输出合计，不重置、不过期），OpenAI兼容，模型Arka 1.2 Max",
+      "originalPrice": "100万Token（按其单价约值$0.10-0.40）",
+      "condition": "注册BuildItOmi账号创建API Key，免绑卡",
+      "deadline": null,
+      "deadlineNote": "官方未公布领取截止日；免费Token不过期",
+      "claimUrl": "https://arka.builditomi.com/billing",
+      "source": "Arka官方计费页（2026-12-29核实）",
+      "logoDomain": "arka.builditomi.com",
+      "discoveredAt": "2026-12-29",
+      "permanent": false,
+      "needCard": false,
+      "realName": false,
+      "autoRenew": false,
+      "region": "未注明地区限制（印度团队）",
+      "newUserOnly": true,
+      "notes": "新模型无独立评测、面值小，尝鲜可以勿作生产依赖；$2买$100额度是付费活动未收录。未经你确认我不会代注册。"
+    },
+    {
+      "id": "81",
       "name": "AMD Radeon Token Factory 每日免费API",
       "category": "API与Token",
       "grade": "A",
@@ -24,7 +134,7 @@
       "notes": "pts不是钱也不是积分，不同模型扣率不同；试用性质勿作生产唯一依赖。未经你确认我不会代注册。"
     },
     {
-      "id": "nebius-builder-125",
+      "id": "82",
       "name": "Nebius AI Builder Program 免费额度包",
       "category": "API与Token",
       "grade": "A",
@@ -46,7 +156,7 @@
       "notes": "AI Cloud $25官方明说免绑卡；仅限学习/测试/原型，禁生产与营收用途。未经你确认我不会代申请/提交信息。"
     },
     {
-      "id": "clod-free-tier",
+      "id": "83",
       "name": "CLōD 每日免费API额度",
       "category": "API与Token",
       "grade": "B",
@@ -68,7 +178,7 @@
       "notes": "免费文本模型多为开源小模型；充值从$5起、一次性不订阅。未经你确认我不会代注册。"
     },
     {
-      "id": "epic-alien-isolation",
+      "id": "74",
       "name": "Epic Games《Alien: Isolation》",
       "category": "游戏",
       "grade": "A",
@@ -90,7 +200,7 @@
       "notes": "今晚24:00截止；仅Windows版标准版。未经你确认我不会代领。"
     },
     {
-      "id": "today-ai-300m",
+      "id": "75",
       "name": "Today AI 新用户3亿Token",
       "category": "AI会员",
       "grade": "A",
@@ -112,7 +222,7 @@
       "notes": "Token只能在Today产品内用，不能转API/提现；消耗规则以App权益页为准。未经你确认我不会代注册。"
     },
     {
-      "id": "regolo-trial-30d",
+      "id": "76",
       "name": "Regolo 30天免费试用",
       "category": "API与Token",
       "grade": "A",
@@ -134,7 +244,7 @@
       "notes": "大模型有用量倍率（DeepSeek x3、GLM x5），实际可用量少于面值；公平使用限流。未经你确认我不会代注册。"
     },
     {
-      "id": "baichuan-80",
+      "id": "77",
       "name": "百川智能新用户赠送金",
       "category": "API与Token",
       "grade": "B",
@@ -156,7 +266,7 @@
       "notes": "1000万是折算口径，实际以控制台余额和所选模型单价为准。未经你确认我不会代注册。"
     },
     {
-      "id": "scaledown-dec-free",
+      "id": "78",
       "name": "ScaleDown 五款专用模型12月限免",
       "category": "API与Token",
       "grade": "B",
@@ -178,7 +288,7 @@
       "notes": "是单任务专用模型不是通用聊天；起始额度有文档口径差异，以控制台为准。未经你确认我不会代注册。"
     },
     {
-      "id": "everyinfra-startups-500",
+      "id": "79",
       "name": "EveryInfra 初创API余额",
       "category": "API与Token",
       "grade": "A",
@@ -200,7 +310,7 @@
       "notes": "门槛是公司邮箱与审核，个人无项目可能不批。未经你确认我不会代申请/提交信息。"
     },
     {
-      "id": "nutrient-free-5",
+      "id": "80",
       "name": "Nutrient API 免费档",
       "category": "API与Token",
       "grade": "B",
@@ -222,7 +332,7 @@
       "notes": "替代已归档的$500活动条目；免费档商用受限、Processor有水印。未经你确认我不会代注册。"
     },
     {
-      "id": "devsky-free-vm",
+      "id": "67",
       "name": "Devsky 免费 VM（巴黎）",
       "category": "服务器域名",
       "grade": "A",
@@ -244,7 +354,7 @@
       "notes": "闲置即删，不适合放唯一数据/当常驻服务器；新服务商无SLA。未经你确认我不会代注册。"
     },
     {
-      "id": "ctyun-ai-cloudpc-1mo",
+      "id": "68",
       "name": "天翼AI云电脑免费1个月",
       "category": "服务器域名",
       "grade": "A",
@@ -266,7 +376,7 @@
       "notes": "只剩2天；到期续费收费，领取时看清自动续费设置。未经你确认我不会代领/代实名。"
     },
     {
-      "id": "fireworks-free-training",
+      "id": "69",
       "name": "Fireworks 免费 Serverless 训练",
       "category": "API与Token",
       "grade": "A",
@@ -288,7 +398,7 @@
       "notes": "训练免费、部署推理照常收费；只支持LoRA。未经你确认我不会代注册。"
     },
     {
-      "id": "qianwen-newyear-invite",
+      "id": "70",
       "name": "千问年终加油季邀请Token",
       "category": "AI会员",
       "grade": "B",
@@ -310,7 +420,7 @@
       "notes": "是App内积分不是API额度；需真邀请新用户，自己邀自己有风控风险别试。"
     },
     {
-      "id": "daex-free-plan",
+      "id": "71",
       "name": "DAEX Free 编程Agent云电脑",
       "category": "服务器域名",
       "grade": "B",
@@ -332,7 +442,7 @@
       "notes": "广告赞助：免费聊天显示赞助卡，可能按内容匹配，敏感代码慎用；模型用量用自有订阅/Key。未经你确认我不会代注册。"
     },
     {
-      "id": "botkeep-christmas-2026",
+      "id": "72",
       "name": "Botkeep Christmas Free 托管",
       "category": "服务器域名",
       "grade": "B",
@@ -354,7 +464,7 @@
       "notes": "面板含不可隐藏赞助位；容量曾满，兑换后以面板到期日为准。未经你确认我不会代注册。"
     },
     {
-      "id": "steam-holiday-express",
+      "id": "73",
       "name": "Steam《The Holiday Express》",
       "category": "游戏",
       "grade": "B",
@@ -376,7 +486,7 @@
       "notes": "同批Metrolink包需Train Sim World 7+线路DLC才能玩，未单列。"
     },
     {
-      "id": "inferaft-daily-10m",
+      "id": "62",
       "name": "Inferaft 每日免费Token",
       "category": "API与Token",
       "grade": "A",
@@ -398,7 +508,7 @@
       "notes": "第三方模型网关非DeepSeek官方，敏感内容慎发；仅DeepSeek V4.1 Flash免费，其他模型需付费。未经你确认我不会代注册。"
     },
     {
-      "id": "munito-free-tier",
+      "id": "63",
       "name": "Munito AI 免费层",
       "category": "API与Token",
       "grade": "A",
@@ -420,7 +530,7 @@
       "notes": "免费流量走闲置算力、低优先级，高峰可能429/503；第三方推理平台，敏感内容慎发。未经你确认我不会代注册。"
     },
     {
-      "id": "ateve-search-free",
+      "id": "64",
       "name": "Ateve 搜索/抓取API免费档",
       "category": "API与Token",
       "grade": "A",
@@ -442,7 +552,7 @@
       "notes": "新产品，免费额度可能随推广期调整，勿作唯一依赖。未经你确认我不会代注册。"
     },
     {
-      "id": "clixad-daily-300k",
+      "id": "65",
       "name": "Clixad 编程助手每日免费额度",
       "category": "AI会员",
       "grade": "B",
@@ -464,7 +574,7 @@
       "notes": "广告赞助：免费额度仅在同意输入框上方广告按输入内容匹配时开放，关广告/脚本调用则扣Credits；敏感代码慎用。未经你确认我不会代注册。"
     },
     {
-      "id": "antdigital-dtmaas-1000",
+      "id": "66",
       "name": "蚂蚁数科 DTMaaS 新客免费版",
       "category": "API与Token",
       "grade": "B",
@@ -486,29 +596,7 @@
       "notes": "支付宝2000包今天关窗，想拿要趁今天在支付宝搜AI福利社；普通按量Key不扣赠送积分。未经你确认我不会代注册。"
     },
     {
-      "id": "winxdvd-christmas-2026",
-      "name": "WinXDVD 圣诞软件礼包第二轮",
-      "category": "正版软件",
-      "grade": "A",
-      "benefit": "第二轮11款Windows付费软件免费授权（WinX DVD Copy Pro终生版领衔，含Ashampoo WinOptimizer 28、Advanced SystemCare 20等，多款终生/1年），全活动22款总价值$1,029",
-      "originalPrice": "$1,029（22款合计）",
-      "condition": "官网活动页填邮箱解锁，逐款下载并在活动期内注册激活；热门款每日限量约1000份",
-      "deadline": "2026-12-29T07:59:00.000Z",
-      "deadlineNote": "2026-12-28 23:59 PST截止（北京时间12-29 15:59），须在活动期内注册",
-      "claimUrl": "https://www.winxdvd.com/giveaway/advent-calendar.htm",
-      "source": "WinXDVD官方活动页（2026-12-28核实第二轮进行中）",
-      "logoDomain": "winxdvd.com",
-      "discoveredAt": "2026-12-27",
-      "permanent": false,
-      "needCard": false,
-      "realName": false,
-      "autoRenew": false,
-      "region": "Windows版",
-      "newUserOnly": false,
-      "notes": "只剩约1天多；多数授权无免费升级、活动后不支持重装激活，挑用得上的先激活。"
-    },
-    {
-      "id": "wonderfox-christmas-round2",
+      "id": "58",
       "name": "WonderFox 圣诞软件礼包第二轮",
       "category": "正版软件",
       "grade": "B",
@@ -530,7 +618,7 @@
       "notes": "只从官网下载，防假下载页捆绑；赠送授权无技术支持。"
     },
     {
-      "id": "sensenova-token-plan",
+      "id": "59",
       "name": "商汤 SenseNova Token Plan 公测",
       "category": "API与Token",
       "grade": "A",
@@ -552,7 +640,7 @@
       "notes": "积分口径以登录后控制台为准；公测规则可能调整，勿作生产唯一依赖。未经你确认我不会代注册。"
     },
     {
-      "id": "articul8-bivia-1b",
+      "id": "60",
       "name": "Articul8 Bivia 决策模型API",
       "category": "API与Token",
       "grade": "B",
@@ -574,7 +662,7 @@
       "notes": "是决策/分类模型，不生成文本，别当通用聊天模型；实际到账额度以账号为准。"
     },
     {
-      "id": "vaaya-free-llm",
+      "id": "61",
       "name": "Vaaya 免费LLM API",
       "category": "API与Token",
       "grade": "C",
@@ -596,7 +684,7 @@
       "notes": "大陆不可用是硬伤，故评C留档；第三方路由，敏感代码慎用。未经你确认我不会代注册。"
     },
     {
-      "id": "wechat-miniprogram-1b",
+      "id": "52",
       "name": "微信小程序成长计划二期",
       "category": "API与Token",
       "grade": "A",
@@ -618,7 +706,7 @@
       "notes": "不是通用API Key，外部工具/反代不扣免费额度且有封号风险；未经你确认我不会代注册。"
     },
     {
-      "id": "openrouter-inworld-free",
+      "id": "54",
       "name": "OpenRouter × Inworld 实时语音",
       "category": "API与Token",
       "grade": "B",
@@ -640,7 +728,7 @@
       "notes": "别选付费版模型ID。"
     },
     {
-      "id": "workbuddy-intl-deepseek-free",
+      "id": "55",
       "name": "WorkBuddy国际版 DeepSeek V4.1 Flash",
       "category": "AI会员",
       "grade": "B",
@@ -662,7 +750,7 @@
       "notes": "带SG版本正常计费别选错。"
     },
     {
-      "id": "dots3-note-prev-free",
+      "id": "48",
       "name": "小红书 Dots · dots3-note-prev",
       "category": "API与Token",
       "grade": "A",
@@ -684,7 +772,7 @@
       "notes": "Preview模型，勿作生产唯一依赖；部分客户端需支持自定义请求头。未经你确认我不会代注册。"
     },
     {
-      "id": "fish-s3-pro-free",
+      "id": "49",
       "name": "Fish Audio S3 Pro 免费模型",
       "category": "API与Token",
       "grade": "B",
@@ -706,7 +794,7 @@
       "notes": "只剩约4天；免费版无企业级TTFA/DPA/ZDR保障，中文按3字节/字计。"
     },
     {
-      "id": "huawei-codearts-300",
+      "id": "50",
       "name": "华为云码道 CodeArts 新用户积分",
       "category": "AI会员",
       "grade": "B",
@@ -728,7 +816,7 @@
       "notes": "老用户不重复发放；学生认证另送4000积分（90天，需在读学生）。未经你确认我不会代注册。"
     },
     {
-      "id": "modal-starter-30",
+      "id": "51",
       "name": "Modal Starter 每月免费算力",
       "category": "服务器域名",
       "grade": "A",
@@ -750,7 +838,7 @@
       "notes": "需绑支付方式，超额自动扣费；$30不覆盖Model API，Token从首个请求起收费。未经你确认我不会代绑卡。"
     },
     {
-      "id": "baidu-qianfan-17m",
+      "id": "44",
       "name": "百度千帆新用户免费额度",
       "category": "API与Token",
       "grade": "B",
@@ -772,7 +860,7 @@
       "notes": "每模型额度独立不互通，模型版本偏旧；开通前确认超额计费设置。未经你确认我不会代注册。"
     },
     {
-      "id": "aliyun-bailian-free",
+      "id": "45",
       "name": "阿里云百炼新人免费额度",
       "category": "API与Token",
       "grade": "A",
@@ -794,7 +882,7 @@
       "notes": "地域选错无额度还照常计费；务必开免费额度用完即停，默认耗尽转按量付费。未经你确认我不会代开通。"
     },
     {
-      "id": "ecloud-moma-25m",
+      "id": "46",
       "name": "移动云 MoMA 免费试用",
       "category": "API与Token",
       "grade": "A",
@@ -816,7 +904,7 @@
       "notes": "合作/机密模型不支持，不在名单模型照常计费；额度用完未订购模型自动暂停。未经你确认我不会代领。"
     },
     {
-      "id": "keepr-lifetime",
+      "id": "47",
       "name": "Keepr 照片整理 · 终生版限免",
       "category": "正版软件",
       "grade": "B",
@@ -838,7 +926,7 @@
       "notes": "若显示收费说明限免已结束，不要点订阅。含广告。"
     },
     {
-      "id": "scnet-10m",
+      "id": "38",
       "name": "SCNet 国家超算互联网 MaaS",
       "category": "API与Token",
       "grade": "A",
@@ -860,7 +948,7 @@
       "notes": "坑：赠送额度用完会自动扣现金余额，账户别留大额余额或设用量上限。未经你确认我不会代注册。"
     },
     {
-      "id": "isaacus-100",
+      "id": "39",
       "name": "Isaacus 法律 AI API",
       "category": "API与Token",
       "grade": "B",
@@ -882,7 +970,7 @@
       "notes": "需绑支付方式，超额按 Token 计费；法律领域专用模型，通用场景价值有限。未经你确认我不会代绑卡。"
     },
     {
-      "id": "groq-free-tier",
+      "id": "40",
       "name": "Groq API 免费层",
       "category": "API与Token",
       "grade": "B",
@@ -904,7 +992,7 @@
       "notes": "速度快但每日 100 次请求是主要瓶颈；适合轻量常驻调用。"
     },
     {
-      "id": "gotoai-2m",
+      "id": "41",
       "name": "GotoAI 嵌入 API（日本）",
       "category": "API与Token",
       "grade": "B",
@@ -926,7 +1014,7 @@
       "notes": "免绑卡档只有 200 万；2000 万需绑卡，未经你确认我不会代绑。"
     },
     {
-      "id": "voyage-200m",
+      "id": "33",
       "name": "Voyage AI 向量/重排 API",
       "category": "API与Token",
       "grade": "A",
@@ -948,7 +1036,7 @@
       "notes": "做 RAG/检索/重排时量非常大；注意别选旧模型，会直接计费。"
     },
     {
-      "id": "speechmatics-100",
+      "id": "34",
       "name": "Speechmatics 语音转写 API",
       "category": "API与Token",
       "grade": "A",
@@ -970,7 +1058,7 @@
       "notes": "与 Deepgram $200、AssemblyAI $50 可叠加轮换；额度用完 API 暂停，不自动扣费。"
     },
     {
-      "id": "dlnew-10m-weekly",
+      "id": "35",
       "name": "dl.new Free 编程计划",
       "category": "AI会员",
       "grade": "A",
@@ -992,7 +1080,7 @@
       "notes": "第三方路由服务，敏感代码慎用；用完暂停到下周一，不收超额费。未经你确认我不会代注册。"
     },
     {
-      "id": "assemblyai-50",
+      "id": "36",
       "name": "AssemblyAI 语音 API",
       "category": "API与Token",
       "grade": "B",
@@ -1014,7 +1102,7 @@
       "notes": "免绑卡不过期；与 Deepgram/Speechmatics 语音额度互补。"
     },
     {
-      "id": "tencent-tokenhub-1m",
+      "id": "37",
       "name": "腾讯云 TokenHub 新人体验包",
       "category": "API与Token",
       "grade": "B",
@@ -1036,7 +1124,7 @@
       "notes": "冻结金是最大门槛：领多个模型需账户里先有可冻结余额，解冻规则以控制台为准；只领近期要用的模型。未经你确认我不会代领。"
     },
     {
-      "id": "modelscope-amd-100h",
+      "id": "27",
       "name": "魔搭 × AMD 开发者激励计划 2.0",
       "category": "服务器域名",
       "grade": "S",
@@ -1058,7 +1146,7 @@
       "notes": "大显存可跑大模型推理/微调；单次运行时长与空闲关机规则以 Notebook 页面为准。未经你确认我不会代注册。"
     },
     {
-      "id": "perfloop-100",
+      "id": "30",
       "name": "Perfloop 代码性能/Bug 修复",
       "category": "AI会员",
       "grade": "A",
@@ -1080,7 +1168,7 @@
       "notes": "免绑卡注册；余额用完需预付费充值才继续，不开自动充值就不会自动扣费。连接仓库前看清 GitHub App 权限范围。"
     },
     {
-      "id": "youcom-100",
+      "id": "31",
       "name": "You.com 搜索 API",
       "category": "API与Token",
       "grade": "A",
@@ -1102,7 +1190,7 @@
       "notes": "免绑卡，额度用完返回 402 硬停；Research 高档位单价高，调用前固定 effort 档位。"
     },
     {
-      "id": "aws-quick-plus-30d",
+      "id": "32",
       "name": "AWS Quick Plus 30 天试用",
       "category": "AI会员",
       "grade": "B",
@@ -1124,7 +1212,7 @@
       "notes": "试用结束可选继续 Plus 或降回 Free；这是 Quick 界面内使用，不是免费 Claude API。挑能集中用的月份再注册。"
     },
     {
-      "id": "cockroachdb-400",
+      "id": "24",
       "name": "CockroachDB Cloud",
       "category": "服务器域名",
       "grade": "S",
@@ -1146,7 +1234,7 @@
       "notes": "免绑卡大额云数据库额度；试用结束前不绑卡则暂停、宽限期后删除，别把唯一数据放上面。未经你确认我不会代注册。"
     },
     {
-      "id": "reducto-150",
+      "id": "25",
       "name": "Reducto 文档解析 API",
       "category": "API与Token",
       "grade": "A",
@@ -1168,7 +1256,7 @@
       "notes": "免绑卡；与 Nutrient/Unstructured 同为文档解析额度，可叠加轮换用。"
     },
     {
-      "id": "rime-50-monthly",
+      "id": "26",
       "name": "Rime 语音 API",
       "category": "API与Token",
       "grade": "A",
@@ -1190,7 +1278,7 @@
       "notes": "每月白嫖 $50 语音额度，约1600分钟 Mist v3；与 Deepgram $200 一次性额度互补。"
     },
     {
-      "id": "deepgram-200",
+      "id": "21",
       "name": "Deepgram 语音 API",
       "category": "API与Token",
       "grade": "S",
@@ -1212,7 +1300,7 @@
       "notes": "免绑卡、不过期，是目前语音 API 里最大额的免费额度；做转写/播客/语音功能时优先用。"
     },
     {
-      "id": "unstructured-150",
+      "id": "22",
       "name": "Unstructured 文档解析 API",
       "category": "API与Token",
       "grade": "A",
@@ -1234,7 +1322,7 @@
       "notes": "免绑卡预付费，零扣费风险；批量解析 PDF/文档时很划算。"
     },
     {
-      "id": "render-holiday-15",
+      "id": "23",
       "name": "Render 节日云额度",
       "category": "服务器域名",
       "grade": "B",
@@ -1256,7 +1344,7 @@
       "notes": "需绑支付方式，超额/到期后继续运行的服务会自动扣费；领了记得设停用提醒。未经你确认我不会代领。"
     },
     {
-      "id": "devin-chatgpt-200",
+      "id": "2",
       "name": "Devin（Cognition）",
       "category": "AI会员",
       "grade": "S",
@@ -1278,7 +1366,7 @@
       "notes": "免绑卡。建议挑一个能集中用的月份再兑换，别浪费 30 天窗口。"
     },
     {
-      "id": "replit-pro-2mo",
+      "id": "3",
       "name": "Replit Pro",
       "category": "AI会员",
       "grade": "S",
@@ -1300,7 +1388,7 @@
       "notes": "免绑卡；用工作邮箱前先确认公司政策。2 个月从验证邮箱起算。"
     },
     {
-      "id": "qiniu-conatus",
+      "id": "4",
       "name": "七牛云 Conatus",
       "category": "API与Token",
       "grade": "S",
@@ -1322,7 +1410,7 @@
       "notes": "需实名；用尽直接报错、不自动扣费。把批处理大任务排进窗口，结果落袋。"
     },
     {
-      "id": "sybil-free-api",
+      "id": "6",
       "name": "Sybil 开源模型 API",
       "category": "API与Token",
       "grade": "A",
@@ -1344,7 +1432,7 @@
       "notes": "官方文档写明免费期内不扣额度；冷门模型首次唤醒可能等几分钟。"
     },
     {
-      "id": "workbuddy-hy41",
+      "id": "7",
       "name": "腾讯 WorkBuddy · 混元 Hy4.1 flash",
       "category": "AI会员",
       "grade": "A",
@@ -1366,7 +1454,7 @@
       "notes": "仅客户端内免费，API 侧收费。"
     },
     {
-      "id": "gear-pro-1yr",
+      "id": "11",
       "name": "Gear 浏览器 Pro 高级版",
       "category": "正版软件",
       "grade": "B",
@@ -1388,7 +1476,7 @@
       "notes": "开发者明示到期不自动续期。"
     },
     {
-      "id": "cubebox-lifetime",
+      "id": "14",
       "name": "CubeBox 理物 · 永久会员限免",
       "category": "正版软件",
       "grade": "B",
@@ -1410,7 +1498,7 @@
       "notes": "如果显示收费说明限免已结束，不要点试用/订阅。"
     },
     {
-      "id": "lovable-20-credits",
+      "id": "15",
       "name": "Lovable 移动 App 免费额度",
       "category": "AI会员",
       "grade": "B",
@@ -1432,7 +1520,7 @@
       "notes": "小额积分，有现成项目再用。"
     },
     {
-      "id": "oracle-always-free",
+      "id": "17",
       "name": "Oracle Cloud Always Free",
       "category": "服务器域名",
       "grade": "S",
@@ -1454,7 +1542,7 @@
       "notes": "需绑卡验证，未经你确认我不会代注册。闲置机器可能被回收。"
     },
     {
-      "id": "cloudflare-workers-ai",
+      "id": "18",
       "name": "Cloudflare Workers AI",
       "category": "API与Token",
       "grade": "A",
@@ -1476,7 +1564,7 @@
       "notes": "适合轻量常驻调用。"
     },
     {
-      "id": "gemini-api-free",
+      "id": "19",
       "name": "Google Gemini API 免费层",
       "category": "API与Token",
       "grade": "A",
@@ -1498,7 +1586,7 @@
       "notes": "免费层数据可能用于改进产品，敏感内容别喂。"
     },
     {
-      "id": "github-student-pack",
+      "id": "20",
       "name": "GitHub Student Developer Pack",
       "category": "服务器域名",
       "grade": "C",
@@ -1520,7 +1608,7 @@
       "notes": "价值高但门槛高：非在读学生领不了，故评 C 级留档。"
     },
     {
-      "id": "keenable-100k",
+      "id": "16",
       "name": "Keenable 搜索 API",
       "category": "API与Token",
       "grade": "A",
