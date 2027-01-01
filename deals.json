@@ -1674,28 +1674,6 @@
       "notes": "广告赞助：免费聊天显示赞助卡，可能按内容匹配，敏感代码慎用；模型用量用自有订阅/Key。未经你确认我不会代注册。"
     },
     {
-      "id": "botkeep-christmas-2026",
-      "name": "Botkeep Christmas Free 托管",
-      "category": "服务器域名",
-      "grade": "B",
-      "benefit": "兑换码CHRISTMAS2026得3个月免费托管：3个服务器槽位共享1.5GB RAM/1 vCore/1GB存储，Discord bot/应用/网站",
-      "originalPrice": "标准Free为512MB/0.5核/1GB",
-      "condition": "注册并验证邮箱的标准Free账号（含新账号）面板兑换码，一账号一次，限10,000名；免费欧洲节点，加拿大节点€0.99/30天",
-      "deadline": "2027-01-02T08:00:00+08:00",
-      "deadlineNote": "活动2026-12-23至2027-01-01 CET，兑换窗口至2027-01-02 00:00 UTC（北京时间08:00）",
-      "claimUrl": "https://botkeep.cloud/christmas-free",
-      "source": "Botkeep官方活动页（2026-12-28核实）",
-      "logoDomain": "botkeep.cloud",
-      "discoveredAt": "2026-12-28",
-      "permanent": false,
-      "needCard": false,
-      "realName": false,
-      "autoRenew": false,
-      "region": "欧洲节点免费",
-      "newUserOnly": false,
-      "notes": "面板含不可隐藏赞助位；容量曾满，兑换后以面板到期日为准。未经你确认我不会代注册。"
-    },
-    {
       "id": "steam-holiday-express",
       "name": "Steam《The Holiday Express》",
       "category": "游戏",
